@@ -207,14 +207,11 @@ proxy-groups:
   - 👆 手动选择
   - DIRECT
 rules:
-- DOMAIN-SUFFIX,qwenlm.ai,国内AI
-- DOMAIN-SUFFIX,tongyi.aliyun.com,国内AI
-- DOMAIN-SUFFIX,deepseek.com,国内AI
-- DOMAIN-SUFFIX,deepseek.ai,国内AI
-- DOMAIN-SUFFIX,kimi.com,国内AI
-- DOMAIN-SUFFIX,moonshot.cn,国内AI
-- DOMAIN-SUFFIX,doubao.com,国内AI
-- DOMAIN-SUFFIX,yuanbao.tencent.com,国内AI
+- DOMAIN-SUFFIX,bing.com,国内AI
+
+
+
+
 - DOMAIN-SUFFIX,qwen.ai,国际AI
 - DOMAIN-SUFFIX,z.ai,国际AI
 - DOMAIN-SUFFIX,chatgpt.com,国际AI
