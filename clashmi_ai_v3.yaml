@@ -198,7 +198,7 @@ proxy-groups:
   type: select
   proxies:
   - DIRECT
-  - 🚀 
+  - 🚀 节点选择
   - 👆 手动切换
 - name: 国际AI
   type: select
