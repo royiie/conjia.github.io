@@ -182,10 +182,10 @@ proxies:
 proxy-groups:
 - name: 🚀 节点选择
   proxies:
-  - 👆 手动切换
+  - 👆 手动选择
   - DIRECT
   type: select
-- name: 👆 手动切换
+- name: 👆 手动选择
   proxies:
   - JMS-123713@c9s1.portablesubmarines.com:25697
   - JMS-123713@c9s2.portablesubmarines.com:443
@@ -199,12 +199,12 @@ proxy-groups:
   proxies:
   - DIRECT
   - 🚀 节点选择
-  - 👆 手动切换
+  - 👆 手动选择
 - name: 国际AI
   type: select
   proxies:
   - 🚀 节点选择
-  - 👆 手动切换
+  - 👆 手动选择
   - DIRECT
 rules:
 - DOMAIN-SUFFIX,qwenlm.ai,国内AI
@@ -215,8 +215,6 @@ rules:
 - DOMAIN-SUFFIX,moonshot.cn,国内AI
 - DOMAIN-SUFFIX,doubao.com,国内AI
 - DOMAIN-SUFFIX,yuanbao.tencent.com,国内AI
-- DOMAIN-SUFFIX,bing.com,国内AI
-
 - DOMAIN-SUFFIX,qwen.ai,国际AI
 - DOMAIN-SUFFIX,z.ai,国际AI
 - DOMAIN-SUFFIX,chatgpt.com,国际AI
