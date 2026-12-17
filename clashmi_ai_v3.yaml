@@ -180,12 +180,12 @@ proxies:
   type: vless
   uuid: 356ee370-1310-4974-8bca-a5ede9548d2d
 proxy-groups:
-- name: 🚀 节点选择
+- name: 🚀 
   proxies:
-  - 🚀 手动切换
+  - 👆 手动切换
   - DIRECT
   type: select
-- name: 🚀 手动切换
+- name: 👆 手动切换
   proxies:
   - JMS-123713@c9s1.portablesubmarines.com:25697
   - JMS-123713@c9s2.portablesubmarines.com:443
@@ -198,13 +198,13 @@ proxy-groups:
   type: select
   proxies:
   - DIRECT
-  - 🚀 节点选择
-  - 🚀 手动切换
+  - 🚀 
+  - 👆 手动切换
 - name: 国际AI
   type: select
   proxies:
   - 🚀 节点选择
-  - 🚀 手动切换
+  - 👆 手动切换
   - DIRECT
 rules:
 - DOMAIN-SUFFIX,qwenlm.ai,国内AI
@@ -215,6 +215,7 @@ rules:
 - DOMAIN-SUFFIX,moonshot.cn,国内AI
 - DOMAIN-SUFFIX,doubao.com,国内AI
 - DOMAIN-SUFFIX,yuanbao.tencent.com,国内AI
+- DOMAIN-SUFFIX,bing.com,国内AI
 
 - DOMAIN-SUFFIX,qwen.ai,国际AI
 - DOMAIN-SUFFIX,z.ai,国际AI
@@ -243,7 +244,7 @@ rules:
 - RULE-SET,geosite-ruleset-cn,DIRECT
 - RULE-SET,geoip-ruleset-cn,DIRECT
 - GEOIP,CN,DIRECT
-- MATCH,🚀 节点选择
+- MATCH,🚀 
 sub-rules: {}
 listeners: []
 hosts: {}
