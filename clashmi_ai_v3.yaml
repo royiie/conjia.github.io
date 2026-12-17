@@ -180,7 +180,7 @@ proxies:
   type: vless
   uuid: 356ee370-1310-4974-8bca-a5ede9548d2d
 proxy-groups:
-- name: 🚀 
+- name: 🚀 节点选择
   proxies:
   - 👆 手动切换
   - DIRECT
@@ -244,7 +244,7 @@ rules:
 - RULE-SET,geosite-ruleset-cn,DIRECT
 - RULE-SET,geoip-ruleset-cn,DIRECT
 - GEOIP,CN,DIRECT
-- MATCH,🚀 
+- MATCH,🚀 节点选择
 sub-rules: {}
 listeners: []
 hosts: {}
